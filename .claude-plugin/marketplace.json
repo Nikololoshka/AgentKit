@@ -1,0 +1,13 @@
+{
+  "name": "agentkit",
+  "owner": {
+    "name": "AgentKit"
+  },
+  "plugins": [
+    {
+      "name": "agentkit",
+      "source": "./",
+      "description": "A bundle of explicitly invoked skills"
+    }
+  ]
+}

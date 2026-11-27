@@ -1,0 +1,6 @@
+{
+  "name": "agentkit",
+  "version": "0.1.0",
+  "description": "A bundle of explicitly invoked skills: ponytail (lazy senior dev mode) and ponytail-review",
+  "license": "MIT"
+}

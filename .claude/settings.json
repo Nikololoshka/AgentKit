@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(*)",
+      "Bash(openspec *)",
+      "Bash(git *)"
+    ]
+  }
+}

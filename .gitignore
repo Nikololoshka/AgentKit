@@ -1,0 +1,10 @@
+.idea
+
+.claude/skills/
+.claude/commands/
+.claude/settings.local.json
+
+.opencode/skills/
+.opencode/commands/
+
+node_modules/

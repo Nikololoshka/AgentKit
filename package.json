@@ -1,0 +1,23 @@
+{
+    "name": "agentkit",
+    "version": "0.1.0",
+    "private": true,
+    "description": "A bundle of explicitly invoked skills",
+    "type": "module",
+    "main": "./src/main/index.js",
+    "exports": {
+        ".": "./src/main/index.js"
+    },
+    "files": [
+        "src/main/",
+        "skills/",
+        ".claude-plugin/",
+        "commands/"
+    ],
+    "scripts": {
+        "test": "node --test \"src/test/**/*.test.js\""
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}
