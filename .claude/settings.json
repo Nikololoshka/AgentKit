@@ -2,8 +2,14 @@
   "permissions": {
     "allow": [
       "WebFetch(*)",
+      "Bash(curl *)",
       "Bash(openspec *)",
-      "Bash(git *)"
+      "Bash(git *)",
+      "Bash(sed -i *)",
+      "Bash(npm *)"
+    ],
+    "deny": [
+      "Bash(gh *)"
     ]
   }
 }
