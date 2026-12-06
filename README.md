@@ -19,7 +19,7 @@ opencode plugin add github:Nikololoshka/AgentKit
 
 ## Skills and commands
 
-| Skill | Claude Code command | Description |
+| Skill | Command | Description |
 | --- | --- | --- |
 | `ponytail` | `/agentkit:ponytail [lite\|full\|ultra\|off] <task>` | Minimal, complete solutions for development tasks. |
 | `ponytail-review` | `/agentkit:ponytail-review [branch \| PR link \| files]` | Review a change for correctness, safety, load, tests, speed, and simplicity. With no argument, reviews uncommitted changes or the last commit. Does not edit code. |

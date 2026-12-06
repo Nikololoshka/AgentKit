@@ -3,7 +3,7 @@ description: Apply the ponytail skill (lazy senior dev mode) to a task
 argument-hint: "[lite|full|ultra|off] <task>"
 ---
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/ponytail/SKILL.md` and follow it for this request.
+Load the `ponytail` skill and follow it for this request.
 
 Arguments: $ARGUMENTS
 
