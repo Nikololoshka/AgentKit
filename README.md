@@ -26,6 +26,7 @@ opencode plugin add github:Nikololoshka/AgentKit
 | `grill-me` | `/agentkit:grill-me [plan or idea]` | Relentless interview to sharpen a plan or design. Delegates to `grilling`. |
 | `grilling` | none | The interview loop behind `grill-me`: rounds of numbered questions with recommended answers. |
 | `wayfinder` | `/agentkit:wayfinder [idea \| map]` | Plan work too big for one session as a map of decision tickets on the issue tracker. |
+| `init-project` | `/agentkit:init-project [claude\|opencode\|both]` | Initialize the current repo for agent work: analyze the project and harness, then set up `AGENTS.md`, `CLAUDE.md`, permissions, and formatters. |
 | `writing-for-agents` | none | Reference for writing skills, `AGENTS.md`, and `CLAUDE.md`. |
 | `research` | none | Investigate a question against primary sources and capture findings as Markdown. Used by `wayfinder`. |
 | `prototype` | none | Build a throwaway prototype to answer a design question. Used by `wayfinder`. |
