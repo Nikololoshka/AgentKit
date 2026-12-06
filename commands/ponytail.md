@@ -1,6 +1,11 @@
 ---
 description: Apply the ponytail skill (lazy senior dev mode) to a task
 argument-hint: "[lite|full|ultra|off] <task>"
+metadata:
+  author: Dietrich Gebert
+  source: https://github.com/DietrichGebert/ponytail
+  license: MIT
+  kit: AgentKit
 ---
 
 Load the `ponytail` skill and follow it for this request.

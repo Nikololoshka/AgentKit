@@ -9,6 +9,11 @@ description: >
 argument-hint: "[lite|full|ultra|off]"
 disable-model-invocation: true
 license: MIT
+metadata:
+  author: Dietrich Gebert
+  source: https://github.com/DietrichGebert/ponytail
+  license: MIT
+  kit: AgentKit
 ---
 
 # Ponytail

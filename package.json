@@ -3,6 +3,9 @@
     "version": "0.1.0",
     "private": true,
     "description": "A bundle of explicitly invoked skills",
+    "author": "Nikolay Vereshchagin",
+    "license": "MIT",
+    "repository": "github:Nikololoshka/AgentKit",
     "type": "module",
     "main": "./src/main/index.js",
     "exports": {

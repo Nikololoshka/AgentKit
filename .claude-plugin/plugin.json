@@ -1,6 +1,12 @@
 {
   "name": "agentkit",
   "version": "0.1.0",
-  "description": "A bundle of explicitly invoked skills: ponytail (lazy senior dev mode) and ponytail-review",
+  "description": "A bundle of explicitly invoked skills and commands: ponytail, ponytail-review, grill-me, wayfinder, and more",
+  "author": {
+    "name": "Nikolay Vereshchagin",
+    "url": "https://github.com/Nikololoshka"
+  },
+  "homepage": "https://github.com/Nikololoshka/AgentKit",
+  "repository": "https://github.com/Nikololoshka/AgentKit",
   "license": "MIT"
 }

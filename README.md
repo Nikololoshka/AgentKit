@@ -23,3 +23,16 @@ opencode plugin add github:Nikololoshka/AgentKit
 | --- | --- | --- |
 | `ponytail` | `/agentkit:ponytail [lite\|full\|ultra\|off] <task>` | Minimal, complete solutions for development tasks. |
 | `ponytail-review` | `/agentkit:ponytail-review [branch \| PR link \| files]` | Review a change for correctness, safety, load, tests, speed, and simplicity. With no argument, reviews uncommitted changes or the last commit. Does not edit code. |
+| `grill-me` | `/agentkit:grill-me [plan or idea]` | Relentless interview to sharpen a plan or design. Delegates to `grilling`. |
+| `grilling` | none | The interview loop behind `grill-me`: rounds of numbered questions with recommended answers. |
+| `wayfinder` | `/agentkit:wayfinder [idea \| map]` | Plan work too big for one session as a map of decision tickets on the issue tracker. |
+| `writing-for-agents` | none | Reference for writing skills, `AGENTS.md`, and `CLAUDE.md`. |
+| `research` | none | Investigate a question against primary sources and capture findings as Markdown. Used by `wayfinder`. |
+| `prototype` | none | Build a throwaway prototype to answer a design question. Used by `wayfinder`. |
+| `domain-modeling` | none | Build and sharpen the domain model: `GLOSSARY.md` and ADRs. Used by `wayfinder`. |
+
+## Credits
+
+`grill-me`, `grilling`, `wayfinder`, `writing-for-agents`, `research`, `prototype`, and `domain-modeling` come from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, © Matt Pocock).
+
+`ponytail` and `ponytail-review` come from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT, © DietrichGebert).

@@ -7,6 +7,11 @@ description: >
   explained in plain English. Use for "review this", "code review", "review
   the last commit", "review my PR", "is this over-engineered", /ponytail-review.
 disable-model-invocation: true
+metadata:
+  author: Dietrich Gebert
+  source: https://github.com/DietrichGebert/ponytail
+  license: MIT
+  kit: AgentKit
 ---
 
 Review a change like the senior developer who will be paged when it breaks.

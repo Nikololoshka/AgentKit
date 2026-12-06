@@ -13,7 +13,7 @@ test("registers every bundled skill and disposes", async () => {
       },
     },
   });
-  assert.deepEqual(added.map((s) => s.id).sort(), ["ponytail", "ponytail-review"]);
+  assert.deepEqual(added.map((s) => s.id).sort(), ["domain-modeling", "grill-me", "grilling", "ponytail", "ponytail-review", "prototype", "research", "wayfinder", "writing-for-agents"]);
   for (const s of added) {
     assert.equal(s.autoinvoke, false);
     assert.ok(s.content.length > 0 && s.description.length > 0 && !s.content.startsWith("---"));
