@@ -6,6 +6,7 @@ metadata:
   source: https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype
   license: MIT
   kit: AgentKit
+  modified-by: Nikolay Vereshchagin
 ---
 
 # Prototype
@@ -16,8 +17,8 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:
 
-- **"Does this logic / state model feel right?"** → read [LOGIC.md](LOGIC.md).
-- **"What should this look like?"** → read [UI.md](UI.md).
+- **"Does this logic / state model feel right?"** → read [LOGIC.md](reference/LOGIC.md).
+- **"What should this look like?"** → read [UI.md](reference/UI.md).
 
 The two branches produce very different artifacts, so getting this wrong wastes the whole prototype. If the question is genuinely ambiguous and the user isn't reachable, default to whichever branch better matches the surrounding code (a backend module → logic; a page or component → UI) and state the assumption at the top of the prototype.
 
